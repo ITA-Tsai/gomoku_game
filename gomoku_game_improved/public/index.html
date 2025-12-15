@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>五子棋 (Gomoku)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>五子棋遊戲</h1>
+    <div class="controls">
+      <button id="vsComputer">與電腦對戰</button>
+      <button id="vsFriend">與朋友對戰</button>
+    </div>
+    <div id="status">請選擇遊戲模式。</div>
+    <div id="board" class="board hidden"></div>
+    <button id="reset" class="hidden">重新開始</button>
+  </div>
+  <!-- socket.io will be served by the server when playing online -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
